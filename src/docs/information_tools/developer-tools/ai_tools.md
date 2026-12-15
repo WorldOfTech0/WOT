@@ -44,7 +44,7 @@
 
 ## ▷ Developer Utilities
 
-- 🌐 **[Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources)** - LLM API Resources
+- 🌐 **[Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis)** - LLM API Resources
 - ⭐ **[⁠CodeRabbit](https://www.coderabbit.ai/)**, [PR-Agent](https://github.com/qodo-ai/pr-agent) - Pull Request Reviews / Feedback
 - [Skills](https://skills.sh/) - Add Capabilities to AI Agents
 - [⁠Code2prompt](https://github.com/mufeedvh/code2prompt) - Codebase To LLM Prompt
